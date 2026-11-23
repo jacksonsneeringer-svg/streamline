@@ -1,67 +1,67 @@
 {
-  "date": "2026-11-16",
-  "issueDateLabel": "November 16, 2026",
-  "subject": "Tatjana Smith heads to the Netherlands",
-  "preheader": "Plus Bolles keeps its dynasty alive and a coach needs the swim community's support.",
+  "date": "2026-11-23",
+  "issueDateLabel": "November 23, 2026",
+  "subject": "A record so thin it barely fits on paper",
+  "preheader": "One hundredth of a second. An 8th grader. And a stress fracture that changes everything.",
   "heroHeading": "Good morning swimmers and happy Monday",
-  "heroTeaser": "Tatjana Smith is switching flags to the Netherlands, and the story of how that split happened is messier than you might expect.",
+  "heroTeaser": "Collin Holgerson just broke a five-year-old national age group record by a single hundredth of a second, and he did it in the 50 back before he even gets to college.",
   "outroLine": "That's the week in the water. Happy swimming,",
   "workout": {
-    "dateLabel": "Mon, Nov 16 &middot; Distance freestyle in the pool, core and stability on land",
+    "dateLabel": "Mon, Nov 23 &middot; freestyle aerobic base in the pool, rotational core and hip stability on land",
     "swimSet": {
       "title": "Today's Swim Set",
-      "description": "Long aerobic freestyle repeats designed to build your engine -- the goal is holding clean form and a consistent stroke count all the way through, even when fatigue sets in."
+      "description": "A 3,050-yard aerobic tempo session built around steady freestyle pacing where the goal is consistency from first rep to last, not chasing splits."
     },
     "lift": {
       "title": "Today's Lift",
-      "description": "An anti-rotation stability and rotational power session targeting the core patterns that drive freestyle and backstroke -- exactly the foundation that pays off in the water on a heavy aerobic week."
+      "description": "A stability-focused dryland session targeting rotational core strength and anti-rotation hip control, dialed in for freestyle and backstroke athletes."
     }
   },
   "newsItems": [
     {
-      "topicSlug": "tatjana-sabotaged-herself-swimming-sa-operations-manager-details-countrys-breakup-with-smith",
-      "icon": "doc",
-      "title": "Swimming SA puts its side of the Tatjana story on the record",
-      "body": "<strong>Swimming SA</strong> operations manager <strong>Mafata Modutoane</strong> has gone public with the federation's account of its breakup with <strong>Tatjana Smith</strong>, centering on Smith wearing <strong>Speedo</strong> at the 2023 World Championships instead of the team-mandated <strong>Arena</strong> kit. Whether you sympathize with the athlete or the federation, it is a rare and candid look at how these sponsor disputes can quietly fracture a national team relationship.",
-      "url": "https://swimswam.com/tatjana-sabotaged-herself-swimming-sa-operations-manager-details-countrys-breakup-with-smith/",
-      "source": "SwimSwam"
-    },
-    {
-      "topicSlug": "bolles-boys-girls-dominate-once-again-at-florida-1a-state-championships",
+      "topicSlug": "collin-holgerson-rips-20-54-50-back-at-mccallie-invite-to-lower-boys-17-18-nag-record",
       "icon": "medal",
-      "title": "Bolles just keeps winning -- 39 boys titles in a row",
-      "body": "The <strong>Bolles School</strong> boys captured their <strong>39th consecutive Florida 1A state championship</strong>, while the girls added their <strong>36th straight title</strong>. Both teams won in dominant fashion, cementing a dynasty that has simply no comparison in American high school swimming.",
-      "url": "https://swimswam.com/bolles-boys-girls-dominate-once-again-at-florida-1a-state-championships/",
+      "title": "One hundredth. Holgerson rewrites the 50 back record book.",
+      "body": "<strong>Collin Holgerson</strong> clocked a 20.54 in the 50 back at the <strong>McCallie Invite</strong>, slipping under <strong>Adam Chaney</strong>'s boys' 17-18 NAG record of 20.55 that had stood since 2021. The 18-year-old Tennessee commit did it by the absolute minimum margin the clock allows.",
+      "url": "https://swimswam.com/collin-holgerson-rips-20-54-50-back-at-mccallie-invite-to-lower-boys-17-18-nag-record/",
       "source": "SwimSwam"
     },
     {
-      "topicSlug": "abi-burke-1-this-season-for-15-16-girls-in-100-200-free-leads-barron-collier-girls-to-florida-2a-state-title",
-      "icon": "trend",
-      "title": "Abi Burke breaks a 10-year-old Florida state meet record",
-      "body": "<strong>Abi Burke</strong> of <strong>Barron Collier</strong> set a Florida 2A state meet record in the 200 freestyle, breaking a mark that had stood since 2016 when <strong>Morgan Tankersley</strong> swam it at <strong>Tampa Plant</strong>. Burke is currently ranked number one in the country for 15-16 girls in both the 100 and 200 free, and she led Barron Collier to the team title in the process.",
-      "url": "https://swimswam.com/abi-burke-1-this-season-for-15-16-girls-in-100-200-free-leads-barron-collier-girls-to-florida-2a-state-title/",
-      "source": "SwimSwam"
-    },
-    {
-      "topicSlug": "beloved-club-coach-mavi-sampaio-wife-ana-suffer-serious-injuries-from-head-on-collision",
+      "topicSlug": "mary-sophie-harvey-out-of-short-course-worlds-with-femur-stress-fracture",
       "icon": "doc",
-      "title": "A coach and his family need the community right now",
-      "body": "<strong>Mavi Sampaio</strong>, head coach of <strong>Palm Desert Swim Club</strong>, and his wife <strong>Ana \"Tuca\" Sampaio</strong>, a swim instructor, were both seriously injured in a head-on collision last Monday. If your club or team has a moment to reach out or support this family, now is the time.",
-      "url": "https://swimswam.com/beloved-club-coach-mavi-sampaio-wife-ana-suffer-serious-injuries-from-head-on-collision/",
+      "title": "Harvey out of SC Worlds with stress fracture",
+      "body": "<strong>Mary-Sophie Harvey</strong> announced on Instagram that a stress fracture in her left femur will keep her out of the <strong>2026 Short Course World Championships</strong>. It's a hard blow for the Commonwealth Games multi-medalist heading into one of the year's biggest short course meets.",
+      "url": "https://swimswam.com/mary-sophie-harvey-out-of-short-course-worlds-with-femur-stress-fracture/",
+      "source": "SwimSwam"
+    },
+    {
+      "topicSlug": "8th-grader-jj-rush-sets-new-louisiana-high-school-state-record-moves-to-57-all-time-in-girls-13-14-50-free",
+      "icon": "trend",
+      "title": "8th grader JJ Rush owns Louisiana's all-time 50 free record",
+      "body": "<strong>JJ Rush</strong> broke the Louisiana girls' overall high school state record in the 50 free with a 22.94, clearing the previous mark of 23.11 that had stood since 2005. The 13-14 swimmer now sits at number 57 all-time in her age group nationally.",
+      "url": "https://swimswam.com/8th-grader-jj-rush-sets-new-louisiana-high-school-state-record-moves-to-57-all-time-in-girls-13-14-50-free/",
+      "source": "SwimSwam"
+    },
+    {
+      "topicSlug": "nevada-breaks-program-record-conference-record-and-hits-ncaa-qt-in-womens-200-free-relay-in-time-trial",
+      "icon": "trend",
+      "title": "Nevada's relay trio: program record, conference record, NCAA QT",
+      "body": "<strong>Nevada</strong>'s women ran a 1:27.96 in the 200 free relay during a time trial, checking off three boxes at once: a school record, a Mountain West Conference record, and an NCAA qualifying standard. That's a lot of work done in one swim.",
+      "url": "https://swimswam.com/nevada-breaks-program-record-conference-record-and-hits-ncaa-qt-in-womens-200-free-relay-in-time-trial/",
       "source": "SwimSwam"
     }
   ],
   "athlete": {
-    "name": "Hubert Kos",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Hubert_K%C3%B3s%2C_2023_Pac-12_Championships%2C_400_yard_individual_medley_preliminaries_-_3_March_2023.jpg/330px-Hubert_K%C3%B3s%2C_2023_Pac-12_Championships%2C_400_yard_individual_medley_preliminaries_-_3_March_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "photoCredit": "Photo: Tanis Coralee Leonhardi, CC BY-SA 4.0, via Wikimedia Commons",
+    "name": "Sarah Sjostrom",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Sarah_Sj%C3%B6str%C3%B6m_2013_%28cropped%29.jpg/330px-Sarah_Sj%C3%B6str%C3%B6m_2013_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photoCredit": "Photo: Larske, CC BY-SA 4.0, via Wikimedia Commons",
     "badges": [
-      "Olympic Gold, Paris 2024",
+      "Multiple Olympic Gold",
       "World Record Holder",
-      "2026 World #1 400 IM",
-      "Hungarian National Champion"
+      "Sprint Freestyle Icon",
+      "Multiple World Titles"
     ],
-    "bio": "Hubert Kos is a Hungarian swimmer born on 28 March 2003 and a member of the University of Texas swim team. He has family connections to Ireland through his paternal grandmother and spent time in Cork as a child. He studied at the American International School of Budapest and has two younger siblings, Olivér and Alison, who are also swimmers.\n\nKos holds a world junior record in the 200 metre individual medley. He won bronze at the 2021 European Short Course Championships in the 400 metre individual medley, gold at the 2022 European Aquatics Championships in the 200 metre individual medley, bronze at the 2023 NCAA Division I Championships in the 200 yard backstroke, and gold in the 200 metre backstroke at the 2024 Summer Olympics in Paris."
+    "bio": "Sarah Sjöström is a Swedish competitive swimmer born on 17 August 1993. She specialises in sprint freestyle and butterfly events and is considered one of the most decorated swimmers of all time. She was the first Swedish woman to win an Olympic gold medal in swimming and has participated in five consecutive Olympic Games from Beijing 2008 through Paris 2024.\n\nSjöström has won six Olympic medals, including three gold medals in the 100 metre butterfly, 100 metre freestyle, and 50 metre freestyle. She holds 23 individual medals at long course World Championships, more than any other swimmer in history, and is the current world record holder in the 50 metre butterfly. She also won the Overall Swimming World Cup in 2017 and 2018."
   },
   "events": []
 }
