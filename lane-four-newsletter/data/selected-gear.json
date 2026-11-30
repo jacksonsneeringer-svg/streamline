@@ -1,17 +1,24 @@
 [
   {
-    "slug": "speedo-silicone",
-    "name": "Speedo silicone swim cap",
-    "url": "https://winlanefour.com/best-swim-caps#pick-speedo-silicone",
-    "imageUrl": "https://winlanefour.com/gear/cap-speedo-silicone.jpg",
-    "description": "The reliable default. Durable, comfortable, gentle on hair, and easy to pull on without the hair-yanking drama of latex."
+    "slug": "budget-mp3",
+    "name": "Budget waterproof bone-conduction MP3 headphones",
+    "url": "https://winlanefour.com/best-waterproof-headphones-swimming#pick-budget-mp3",
+    "imageUrl": "https://winlanefour.com/gear/headphones-budget-mp3.jpg",
+    "description": "The low-risk way to find out whether you like swimming to music. Confirm real onboard storage and an IPX8 rating before you buy, then upgrade later if you get hooked."
   },
   {
-    "slug": "tyr-long-hair",
-    "name": "TYR Long Hair silicone swim cap",
-    "url": "https://winlanefour.com/best-swim-caps#pick-tyr-long-hair",
-    "imageUrl": "https://winlanefour.com/gear/cap-tyr-long-hair.jpg",
-    "description": "A deeper, domed shape with extra room that finally ends the long-hair wrestling match — it holds more hair without the painful squeeze or the slow creep off the back of your head mid-set. If a standard cap has never quite fit, this is…"
+    "slug": "mp-focus-snorkel",
+    "name": "MP Michael Phelps Focus Snorkel",
+    "url": "https://winlanefour.com/best-swim-snorkels#pick-mp-focus-snorkel",
+    "imageUrl": "https://winlanefour.com/gear/snorkel-mp-focus.webp",
+    "description": "Rock-stable and low-drag even at all-out speed with fins, with very little wobble. Two things to know before buying: breathing purely through your mouth takes some getting used to (expect a little water up the nose at first), and the strap…"
+  },
+  {
+    "slug": "arena-freeflow",
+    "name": "Arena Freeflow Pull Buoy",
+    "url": "https://winlanefour.com/best-pull-buoys#pick-arena-freeflow",
+    "imageUrl": "https://winlanefour.com/gear/buoy-arena-freeflow.jpg",
+    "description": "A sculpted contour built to sit against the thighs without the death-grip squeeze. If standard peanut buoys have ever felt awkward or chafed, this is the fix — and the more the buoy fits, the more you can relax your lower body, which is…"
   },
   {
     "slug": "finis-team",
@@ -19,12 +26,5 @@
     "url": "https://winlanefour.com/best-swim-caps#pick-finis-team",
     "imageUrl": "https://winlanefour.com/gear/cap-finis-team.jpg",
     "description": "The smart buy for a team, a family, or anyone who loses caps constantly. Team packs in silicone or cheaper latex cover the basics without the per-cap premium."
-  },
-  {
-    "slug": "arena-vortex",
-    "name": "Arena Vortex Elite finger paddle",
-    "url": "https://winlanefour.com/best-swim-paddles#pick-arena-vortex",
-    "imageUrl": "https://winlanefour.com/gear/paddle-arena-vortex.jpg",
-    "description": "Built tough — durable plastic and reliable tubing that survive seasons of chlorine and daily life crammed in a wet gear bag. The shape encourages a good catch position."
   }
 ]

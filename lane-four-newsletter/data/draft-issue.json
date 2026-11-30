@@ -1,67 +1,67 @@
 {
-  "date": "2026-11-23",
-  "issueDateLabel": "November 23, 2026",
-  "subject": "A record so thin it barely fits on paper",
-  "preheader": "One hundredth of a second. An 8th grader. And a stress fracture that changes everything.",
+  "date": "2026-11-30",
+  "issueDateLabel": "November 30, 2026",
+  "subject": "SC Worlds opens in Beijing — who's hunting records?",
+  "preheader": "World records in relay events, Walsh in the fly, and a big week in the pool.",
   "heroHeading": "Good morning swimmers and happy Monday",
-  "heroTeaser": "Collin Holgerson just broke a five-year-old national age group record by a single hundredth of a second, and he did it in the 50 back before he even gets to college.",
+  "heroTeaser": "Gretchen Walsh arrives in Beijing as the world record holder and the heaviest favorite in the butterfly events — and this week we find out if anyone can touch her.",
   "outroLine": "That's the week in the water. Happy swimming,",
   "workout": {
-    "dateLabel": "Mon, Nov 23 &middot; freestyle aerobic base in the pool, rotational core and hip stability on land",
+    "dateLabel": "Mon, Nov 30 &middot; freestyle sprints in the pool, active recovery on land",
     "swimSet": {
       "title": "Today's Swim Set",
-      "description": "A 3,050-yard aerobic tempo session built around steady freestyle pacing where the goal is consistency from first rep to last, not chasing splits."
+      "description": "A lactate threshold power session built around race dives and sprint repeats designed to build fast-twitch response and help you hold form when it counts — 3,000 yards total."
     },
     "lift": {
       "title": "Today's Lift",
-      "description": "A stability-focused dryland session targeting rotational core strength and anti-rotation hip control, dialed in for freestyle and backstroke athletes."
+      "description": "Today is a rest and light movement day, so keep it gentle and let your body recover — come back tomorrow ready to work."
     }
   },
   "newsItems": [
     {
-      "topicSlug": "collin-holgerson-rips-20-54-50-back-at-mccallie-invite-to-lower-boys-17-18-nag-record",
+      "topicSlug": "2026-world-short-course-championships-which-relay-world-records-are-likely-to-go-down-in-beijing",
+      "icon": "trend",
+      "title": "Relay world records are in danger in Beijing",
+      "body": "The <strong>2026 World Short Course Championships</strong> get underway this week, and the <strong>United States</strong> have multiple world records squarely in their sights on the relay front. Analysts expect several records to fall before the week is out.",
+      "url": "https://swimswam.com/2026-world-short-course-championships-which-relay-world-records-are-likely-to-go-down-in-beijing/",
+      "source": "SwimSwam"
+    },
+    {
+      "topicSlug": "2026-sc-worlds-previews-gretchen-walsh-reigns-supreme-over-womens-butterfly-events",
       "icon": "medal",
-      "title": "One hundredth. Holgerson rewrites the 50 back record book.",
-      "body": "<strong>Collin Holgerson</strong> clocked a 20.54 in the 50 back at the <strong>McCallie Invite</strong>, slipping under <strong>Adam Chaney</strong>'s boys' 17-18 NAG record of 20.55 that had stood since 2021. The 18-year-old Tennessee commit did it by the absolute minimum margin the clock allows.",
-      "url": "https://swimswam.com/collin-holgerson-rips-20-54-50-back-at-mccallie-invite-to-lower-boys-17-18-nag-record/",
+      "title": "Walsh is the one to beat in both fly events",
+      "body": "World record holder <strong>Gretchen Walsh</strong> enters the <strong>2026 SC World Championships</strong> as the overwhelming favorite in both the 50 fly and the 100 fly. If the previews are right, the question is not whether she wins but by how much.",
+      "url": "https://swimswam.com/2026-sc-worlds-previews-gretchen-walsh-reigns-supreme-over-womens-butterfly-events/",
       "source": "SwimSwam"
     },
     {
-      "topicSlug": "mary-sophie-harvey-out-of-short-course-worlds-with-femur-stress-fracture",
+      "topicSlug": "alabama-commit-camryn-siegers-completes-career-sweep-in-100-back-at-michigan-division-3-state-meet",
+      "icon": "medal",
+      "title": "Siegers sweeps D3 state 100 back — in record time",
+      "body": "<strong>Camryn Siegers</strong>, an <strong>Alabama</strong> commit, closed out a perfect high school career in the 100 backstroke by winning the <strong>Michigan Division 3 State</strong> title in a meet record 52.47, breaking her own record of 53.37 set last year.",
+      "url": "https://swimswam.com/alabama-commit-camryn-siegers-completes-career-sweep-in-100-back-at-michigan-division-3-state-meet/",
+      "source": "SwimSwam"
+    },
+    {
+      "topicSlug": "cscaa-sends-college-swim-coaches-a-survey-on-the-topic-of-combining-ncaa-swimming-diving-championships-men-women",
       "icon": "doc",
-      "title": "Harvey out of SC Worlds with stress fracture",
-      "body": "<strong>Mary-Sophie Harvey</strong> announced on Instagram that a stress fracture in her left femur will keep her out of the <strong>2026 Short Course World Championships</strong>. It's a hard blow for the Commonwealth Games multi-medalist heading into one of the year's biggest short course meets.",
-      "url": "https://swimswam.com/mary-sophie-harvey-out-of-short-course-worlds-with-femur-stress-fracture/",
-      "source": "SwimSwam"
-    },
-    {
-      "topicSlug": "8th-grader-jj-rush-sets-new-louisiana-high-school-state-record-moves-to-57-all-time-in-girls-13-14-50-free",
-      "icon": "trend",
-      "title": "8th grader JJ Rush owns Louisiana's all-time 50 free record",
-      "body": "<strong>JJ Rush</strong> broke the Louisiana girls' overall high school state record in the 50 free with a 22.94, clearing the previous mark of 23.11 that had stood since 2005. The 13-14 swimmer now sits at number 57 all-time in her age group nationally.",
-      "url": "https://swimswam.com/8th-grader-jj-rush-sets-new-louisiana-high-school-state-record-moves-to-57-all-time-in-girls-13-14-50-free/",
-      "source": "SwimSwam"
-    },
-    {
-      "topicSlug": "nevada-breaks-program-record-conference-record-and-hits-ncaa-qt-in-womens-200-free-relay-in-time-trial",
-      "icon": "trend",
-      "title": "Nevada's relay trio: program record, conference record, NCAA QT",
-      "body": "<strong>Nevada</strong>'s women ran a 1:27.96 in the 200 free relay during a time trial, checking off three boxes at once: a school record, a Mountain West Conference record, and an NCAA qualifying standard. That's a lot of work done in one swim.",
-      "url": "https://swimswam.com/nevada-breaks-program-record-conference-record-and-hits-ncaa-qt-in-womens-200-free-relay-in-time-trial/",
+      "title": "Should the men's and women's NCAAs merge into one meet?",
+      "body": "The <strong>CSCAA</strong> is surveying college swim coaches on a significant structural question: whether to combine the men's and women's <strong>NCAA Division I Swimming and Diving Championships</strong> into a single meet. Coach feedback is being collected now, so the conversation is just getting started.",
+      "url": "https://swimswam.com/cscaa-sends-college-swim-coaches-a-survey-on-the-topic-of-combining-ncaa-swimming-diving-championships-men-women/",
       "source": "SwimSwam"
     }
   ],
   "athlete": {
-    "name": "Sarah Sjostrom",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Sarah_Sj%C3%B6str%C3%B6m_2013_%28cropped%29.jpg/330px-Sarah_Sj%C3%B6str%C3%B6m_2013_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "photoCredit": "Photo: Larske, CC BY-SA 4.0, via Wikimedia Commons",
+    "name": "Noe Ponti",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Swimmer_Noe_Ponti_at_the_78th_Locarno_Film_Festival_02.jpg/330px-Swimmer_Noe_Ponti_at_the_78th_Locarno_Film_Festival_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photoCredit": "Photo: Kalai Ramu, CC BY-SA 4.0, via Wikimedia Commons",
     "badges": [
-      "Multiple Olympic Gold",
-      "World Record Holder",
-      "Sprint Freestyle Icon",
-      "Multiple World Titles"
+      "Swiss national record holder",
+      "2024 SC Worlds 100 fly champion",
+      "Olympic finalist",
+      "World Championship medalist"
     ],
-    "bio": "Sarah Sjöström is a Swedish competitive swimmer born on 17 August 1993. She specialises in sprint freestyle and butterfly events and is considered one of the most decorated swimmers of all time. She was the first Swedish woman to win an Olympic gold medal in swimming and has participated in five consecutive Olympic Games from Beijing 2008 through Paris 2024.\n\nSjöström has won six Olympic medals, including three gold medals in the 100 metre butterfly, 100 metre freestyle, and 50 metre freestyle. She holds 23 individual medals at long course World Championships, more than any other swimmer in history, and is the current world record holder in the 50 metre butterfly. She also won the Overall Swimming World Cup in 2017 and 2018."
+    "bio": "Noè Ponti is a Swiss competitive swimmer born on 1 June 2001. He briefly attended North Carolina State University after the 2020 Olympics before returning to Switzerland to continue professional training.\n\nPonti won a bronze medal in the 100 m butterfly at the 2020 Summer Olympics in Tokyo. He earned a silver medal at the 2022 European Swimming Championships in Rome. At the 2024 Short Course World Championships, he won three gold medals and set world records in the 50 m and 100 m butterfly, also holding the short course world record in the 50 m butterfly."
   },
   "events": []
 }
