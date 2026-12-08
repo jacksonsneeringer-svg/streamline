@@ -1,67 +1,67 @@
 {
-  "date": "2026-11-30",
-  "issueDateLabel": "November 30, 2026",
-  "subject": "SC Worlds opens in Beijing — who's hunting records?",
-  "preheader": "World records in relay events, Walsh in the fly, and a big week in the pool.",
+  "date": "2026-12-07",
+  "issueDateLabel": "December 7, 2026",
+  "subject": "McEvoy & Douglass win Swimmer of the Year 🏆",
+  "preheader": "Plus Leon Marchand's relay split, a school record in the 1000 free, and your Monday set.",
   "heroHeading": "Good morning swimmers and happy Monday",
-  "heroTeaser": "Gretchen Walsh arrives in Beijing as the world record holder and the heaviest favorite in the butterfly events — and this week we find out if anyone can touch her.",
+  "heroTeaser": "Cameron McEvoy and Kate Douglass just walked away with the sport's highest individual honor, and after what happened in Beijing last week, it's hard to argue with either pick.",
   "outroLine": "That's the week in the water. Happy swimming,",
   "workout": {
-    "dateLabel": "Mon, Nov 30 &middot; freestyle sprints in the pool, active recovery on land",
+    "dateLabel": "Mon, Dec 7 &middot; Distance freestyle in the pool, core and stability on land",
     "swimSet": {
       "title": "Today's Swim Set",
-      "description": "A lactate threshold power session built around race dives and sprint repeats designed to build fast-twitch response and help you hold form when it counts — 3,000 yards total."
+      "description": "A 3,100-yard aerobic builder focused on sustained tempo freestyle efforts designed to strengthen your base and keep your catch clean from first lap to last."
     },
     "lift": {
       "title": "Today's Lift",
-      "description": "Today is a rest and light movement day, so keep it gentle and let your body recover — come back tomorrow ready to work."
+      "description": "An anti-rotation stability and rotational hip drive session targeting the core mechanics that power your freestyle and backstroke through every length."
     }
   },
   "newsItems": [
     {
-      "topicSlug": "2026-world-short-course-championships-which-relay-world-records-are-likely-to-go-down-in-beijing",
+      "topicSlug": "cameron-mcevoy-kate-douglass-named-world-aquatics-swimmers-of-the-year",
+      "icon": "medal",
+      "title": "McEvoy and Douglass are the best in the world — officially",
+      "body": "<strong>Cameron McEvoy</strong> and <strong>Kate Douglass</strong> were named <strong>World Aquatics</strong> Swimmers of the Year on Sunday night in Beijing, coming off standout performances at the Short Course World Championships.",
+      "url": "https://swimswam.com/cameron-mcevoy-kate-douglass-named-world-aquatics-swimmers-of-the-year/",
+      "source": "SwimSwam"
+    },
+    {
+      "topicSlug": "2026-sc-world-championships-day-6-relay-analysis-mens-4x100-medley-relay",
       "icon": "trend",
-      "title": "Relay world records are in danger in Beijing",
-      "body": "The <strong>2026 World Short Course Championships</strong> get underway this week, and the <strong>United States</strong> have multiple world records squarely in their sights on the relay front. Analysts expect several records to fall before the week is out.",
-      "url": "https://swimswam.com/2026-world-short-course-championships-which-relay-world-records-are-likely-to-go-down-in-beijing/",
+      "title": "Marchand's fly split is barely human",
+      "body": "<strong>Leon Marchand</strong> posted the number-two butterfly split in history during the men's 4x100 medley relay at the <strong>2026 Short Course World Championships</strong>, adding sprint speed to a week that already included four world records.",
+      "url": "https://swimswam.com/2026-sc-world-championships-day-6-relay-analysis-mens-4x100-medley-relay/",
       "source": "SwimSwam"
     },
     {
-      "topicSlug": "2026-sc-worlds-previews-gretchen-walsh-reigns-supreme-over-womens-butterfly-events",
+      "topicSlug": "2026-sc-world-championships-day-6-relay-analysis-womens-4x100-medley-relay",
       "icon": "medal",
-      "title": "Walsh is the one to beat in both fly events",
-      "body": "World record holder <strong>Gretchen Walsh</strong> enters the <strong>2026 SC World Championships</strong> as the overwhelming favorite in both the 50 fly and the 100 fly. If the previews are right, the question is not whether she wins but by how much.",
-      "url": "https://swimswam.com/2026-sc-worlds-previews-gretchen-walsh-reigns-supreme-over-womens-butterfly-events/",
+      "title": "USA's women's medley relay wasn't even close",
+      "body": "The <strong>United States</strong> women dominated the 4x100 medley relay at the <strong>2026 Short Course World Championships</strong> by more than eight seconds, with three of the four fastest relay splits in history coming from that single race.",
+      "url": "https://swimswam.com/2026-sc-world-championships-day-6-relay-analysis-womens-4x100-medley-relay/",
       "source": "SwimSwam"
     },
     {
-      "topicSlug": "alabama-commit-camryn-siegers-completes-career-sweep-in-100-back-at-michigan-division-3-state-meet",
-      "icon": "medal",
-      "title": "Siegers sweeps D3 state 100 back — in record time",
-      "body": "<strong>Camryn Siegers</strong>, an <strong>Alabama</strong> commit, closed out a perfect high school career in the 100 backstroke by winning the <strong>Michigan Division 3 State</strong> title in a meet record 52.47, breaking her own record of 53.37 set last year.",
-      "url": "https://swimswam.com/alabama-commit-camryn-siegers-completes-career-sweep-in-100-back-at-michigan-division-3-state-meet/",
-      "source": "SwimSwam"
-    },
-    {
-      "topicSlug": "cscaa-sends-college-swim-coaches-a-survey-on-the-topic-of-combining-ncaa-swimming-diving-championships-men-women",
-      "icon": "doc",
-      "title": "Should the men's and women's NCAAs merge into one meet?",
-      "body": "The <strong>CSCAA</strong> is surveying college swim coaches on a significant structural question: whether to combine the men's and women's <strong>NCAA Division I Swimming and Diving Championships</strong> into a single meet. Coach feedback is being collected now, so the conversation is just getting started.",
-      "url": "https://swimswam.com/cscaa-sends-college-swim-coaches-a-survey-on-the-topic-of-combining-ncaa-swimming-diving-championships-men-women/",
+      "topicSlug": "houston-takes-home-conference-win-over-kansas-150-5-130-5-behind-kaeli-whites-1000-free-school-record",
+      "icon": "trend",
+      "title": "Kaeli White drops a school record in the 1000 free",
+      "body": "<strong>Kaeli White</strong> set a school record in the 1,000 freestyle as <strong>Houston</strong> defeated <strong>Kansas</strong> 150.5-130.5, with the Cougars picking up nine event victories on the day.",
+      "url": "https://swimswam.com/houston-takes-home-conference-win-over-kansas-150-5-130-5-behind-kaeli-whites-1000-free-school-record/",
       "source": "SwimSwam"
     }
   ],
   "athlete": {
-    "name": "Noe Ponti",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Swimmer_Noe_Ponti_at_the_78th_Locarno_Film_Festival_02.jpg/330px-Swimmer_Noe_Ponti_at_the_78th_Locarno_Film_Festival_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "photoCredit": "Photo: Kalai Ramu, CC BY-SA 4.0, via Wikimedia Commons",
+    "name": "Bobby Finke",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Medaillenzeremonie_800_Meter_Freistil_Paris_24.jpg/330px-Medaillenzeremonie_800_Meter_Freistil_Paris_24.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photoCredit": "Photo: Gregor Rom, CC BY-SA 4.0, via Wikimedia Commons",
     "badges": [
-      "Swiss national record holder",
-      "2024 SC Worlds 100 fly champion",
-      "Olympic finalist",
-      "World Championship medalist"
+      "2x Olympic Gold",
+      "800 & 1500 Free Champion",
+      "NCAA Champion",
+      "American Record Holder"
     ],
-    "bio": "Noè Ponti is a Swiss competitive swimmer born on 1 June 2001. He briefly attended North Carolina State University after the 2020 Olympics before returning to Switzerland to continue professional training.\n\nPonti won a bronze medal in the 100 m butterfly at the 2020 Summer Olympics in Tokyo. He earned a silver medal at the 2022 European Swimming Championships in Rome. At the 2024 Short Course World Championships, he won three gold medals and set world records in the 50 m and 100 m butterfly, also holding the short course world record in the 50 m butterfly."
+    "bio": "Bobby Finke is an American competitive swimmer born on November 6, 1999. He swam for the University of Florida under coach Anthony Nesty from 2018 to 2022 and previously trained with the Saint Petersburg Aquatics club under coach Fred Lewis. He currently continues training at the University of Florida as part of a professional group.\n\nFinke won two gold medals at the 2020 Summer Olympics in the men's 800-meter and 1500-meter freestyle events. At the 2024 Summer Olympics, he defended his 1500-meter freestyle title in a world record time of 14:30.67 and added a silver medal in the 800-meter freestyle. He was also a multiple NCAA champion and eleven-time All-American during his college career."
   },
   "events": []
 }

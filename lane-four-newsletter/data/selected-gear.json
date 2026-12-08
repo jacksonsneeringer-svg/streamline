@@ -1,17 +1,24 @@
 [
   {
-    "slug": "budget-mp3",
-    "name": "Budget waterproof bone-conduction MP3 headphones",
-    "url": "https://winlanefour.com/best-waterproof-headphones-swimming#pick-budget-mp3",
-    "imageUrl": "https://winlanefour.com/gear/headphones-budget-mp3.jpg",
-    "description": "The low-risk way to find out whether you like swimming to music. Confirm real onboard storage and an IPX8 rating before you buy, then upgrade later if you get hooked."
+    "slug": "sony-walkman-sports",
+    "name": "Sony Sports Walkman with headphones",
+    "url": "https://winlanefour.com/best-waterproof-headphones-swimming#pick-sony-walkman-sports",
+    "imageUrl": "https://winlanefour.com/gear/headphones-sony-walkman-sports.jpg",
+    "description": "If sound quality is the priority, in-ear wins. The seal inside your ear delivers fuller, bassier audio than bone conduction can."
   },
   {
-    "slug": "mp-focus-snorkel",
-    "name": "MP Michael Phelps Focus Snorkel",
-    "url": "https://winlanefour.com/best-swim-snorkels#pick-mp-focus-snorkel",
-    "imageUrl": "https://winlanefour.com/gear/snorkel-mp-focus.webp",
-    "description": "Rock-stable and low-drag even at all-out speed with fins, with very little wobble. Two things to know before buying: breathing purely through your mouth takes some getting used to (expect a little water up the nose at first), and the strap…"
+    "slug": "dmc-elite",
+    "name": "DMC Elite training fins",
+    "url": "https://winlanefour.com/best-swim-fins#pick-dmc-elite",
+    "imageUrl": "https://winlanefour.com/gear/fins-dmc-elite.jpg",
+    "description": "The elite-deck fin. A slightly longer, angled blade rewards a strong, technically sound kick with serious propulsion for underwater dolphin work."
+  },
+  {
+    "slug": "h2o-audio",
+    "name": "H2O Audio bone-conduction swimming headphones with Playlist+",
+    "url": "https://winlanefour.com/best-waterproof-headphones-swimming#pick-h2o-audio",
+    "imageUrl": "https://winlanefour.com/gear/headphones-h2o-audio.jpg",
+    "description": "The real rival to Shokz. Same bone-conduction-plus-storage formula, a different fit that suits some heads better, and Playlist+ for moving your streaming playlists onto the device."
   },
   {
     "slug": "arena-freeflow",
@@ -19,12 +26,5 @@
     "url": "https://winlanefour.com/best-pull-buoys#pick-arena-freeflow",
     "imageUrl": "https://winlanefour.com/gear/buoy-arena-freeflow.jpg",
     "description": "A sculpted contour built to sit against the thighs without the death-grip squeeze. If standard peanut buoys have ever felt awkward or chafed, this is the fix — and the more the buoy fits, the more you can relax your lower body, which is…"
-  },
-  {
-    "slug": "finis-team",
-    "name": "FINIS team swim cap in silicone or latex",
-    "url": "https://winlanefour.com/best-swim-caps#pick-finis-team",
-    "imageUrl": "https://winlanefour.com/gear/cap-finis-team.jpg",
-    "description": "The smart buy for a team, a family, or anyone who loses caps constantly. Team packs in silicone or cheaper latex cover the basics without the per-cap premium."
   }
 ]
