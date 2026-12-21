@@ -1,67 +1,67 @@
 {
-  "date": "2026-12-07",
-  "issueDateLabel": "December 7, 2026",
-  "subject": "McEvoy & Douglass win Swimmer of the Year 🏆",
-  "preheader": "Plus Leon Marchand's relay split, a school record in the 1000 free, and your Monday set.",
+  "date": "2026-12-21",
+  "issueDateLabel": "December 21, 2026",
+  "subject": "A 14-year-old just cracked the all-time 500 free list",
+  "preheader": "Plus: Swammy Awards, an Irish debut, and your Monday aerobic builder.",
   "heroHeading": "Good morning swimmers and happy Monday",
-  "heroTeaser": "Cameron McEvoy and Kate Douglass just walked away with the sport's highest individual honor, and after what happened in Beijing last week, it's hard to argue with either pick.",
+  "heroTeaser": "A 14-year-old just dropped a 500 free time that put her in the top 10 of the all-time age group rankings — and she did it at an intrasquad meet.",
   "outroLine": "That's the week in the water. Happy swimming,",
   "workout": {
-    "dateLabel": "Mon, Dec 7 &middot; Distance freestyle in the pool, core and stability on land",
+    "dateLabel": "Mon, Dec 21 &middot; Distance freestyle in the pool, rotational core on land",
     "swimSet": {
       "title": "Today's Swim Set",
-      "description": "A 3,100-yard aerobic builder focused on sustained tempo freestyle efforts designed to strengthen your base and keep your catch clean from first lap to last."
+      "description": "A 3,100-yard aerobic block built around steady tempo work to develop your distance engine — hold your line, stay long through the finish, and trust the pace."
     },
     "lift": {
       "title": "Today's Lift",
-      "description": "An anti-rotation stability and rotational hip drive session targeting the core mechanics that power your freestyle and backstroke through every length."
+      "description": "Rotational core and anti-extension stability work with a freestyle and backstroke emphasis — the kind of quiet, unglamorous training that keeps your stroke honest when you're tired."
     }
   },
   "newsItems": [
     {
-      "topicSlug": "cameron-mcevoy-kate-douglass-named-world-aquatics-swimmers-of-the-year",
-      "icon": "medal",
-      "title": "McEvoy and Douglass are the best in the world — officially",
-      "body": "<strong>Cameron McEvoy</strong> and <strong>Kate Douglass</strong> were named <strong>World Aquatics</strong> Swimmers of the Year on Sunday night in Beijing, coming off standout performances at the Short Course World Championships.",
-      "url": "https://swimswam.com/cameron-mcevoy-kate-douglass-named-world-aquatics-swimmers-of-the-year/",
-      "source": "SwimSwam"
-    },
-    {
-      "topicSlug": "2026-sc-world-championships-day-6-relay-analysis-mens-4x100-medley-relay",
+      "topicSlug": "14-year-old-autumn-mcintosh-drops-441-64-500-free-at-intrasquad-meet-10-13-14-ever-lowers-drury-pool-record",
       "icon": "trend",
-      "title": "Marchand's fly split is barely human",
-      "body": "<strong>Leon Marchand</strong> posted the number-two butterfly split in history during the men's 4x100 medley relay at the <strong>2026 Short Course World Championships</strong>, adding sprint speed to a week that already included four world records.",
-      "url": "https://swimswam.com/2026-sc-world-championships-day-6-relay-analysis-mens-4x100-medley-relay/",
+      "title": "14-year-old cracks the all-time 500 free list at an intrasquad",
+      "body": "<strong>Autumn McIntosh</strong>, 14, swam a 4:41.64 500 freestyle at an intrasquad meet to move to <strong>#10 all-time in the girls' 13-14 National Age Group rankings</strong>. The swim also broke the Breech Pool record. Not a championship meet. An intrasquad.",
+      "url": "https://swimswam.com/14-year-old-autumn-mcintosh-drops-441-64-500-free-at-intrasquad-meet-10-13-14-ever-lowers-drury-pool-record/",
       "source": "SwimSwam"
     },
     {
-      "topicSlug": "2026-sc-world-championships-day-6-relay-analysis-womens-4x100-medley-relay",
+      "topicSlug": "2026-swammy-awards-central-american-caribbean-female-swimmer-of-the-year-celia-pulido",
       "icon": "medal",
-      "title": "USA's women's medley relay wasn't even close",
-      "body": "The <strong>United States</strong> women dominated the 4x100 medley relay at the <strong>2026 Short Course World Championships</strong> by more than eight seconds, with three of the four fastest relay splits in history coming from that single race.",
-      "url": "https://swimswam.com/2026-sc-world-championships-day-6-relay-analysis-womens-4x100-medley-relay/",
+      "title": "Celia Pulido earns CAC Swimmer of the Year honors",
+      "body": "<strong>Celia Pulido</strong> has been named the 2026 Swammy Award winner for <strong>Central American/Caribbean Female Swimmer of the Year</strong>. She was the most decorated athlete at the CAC Games and came within one place of earning <strong>Mexico's</strong> first-ever World Championships swim medal.",
+      "url": "https://swimswam.com/2026-swammy-awards-central-american-caribbean-female-swimmer-of-the-year-celia-pulido/",
       "source": "SwimSwam"
     },
     {
-      "topicSlug": "houston-takes-home-conference-win-over-kansas-150-5-130-5-behind-kaeli-whites-1000-free-school-record",
-      "icon": "trend",
-      "title": "Kaeli White drops a school record in the 1000 free",
-      "body": "<strong>Kaeli White</strong> set a school record in the 1,000 freestyle as <strong>Houston</strong> defeated <strong>Kansas</strong> 150.5-130.5, with the Cougars picking up nine event victories on the day.",
-      "url": "https://swimswam.com/houston-takes-home-conference-win-over-kansas-150-5-130-5-behind-kaeli-whites-1000-free-school-record/",
+      "topicSlug": "calvin-fry-makes-debut-for-ireland-with-national-record-in-dublin",
+      "icon": "globe",
+      "title": "Calvin Fry opens his Ireland career with a national record",
+      "body": "<strong>Calvin Fry</strong> made his debut racing for <strong>Ireland</strong> at the 2026 Swim Ireland National Winter Championships in Dublin -- and marked the occasion with a national record. A clean way to introduce yourself to a country.",
+      "url": "https://swimswam.com/calvin-fry-makes-debut-for-ireland-with-national-record-in-dublin/",
+      "source": "SwimSwam"
+    },
+    {
+      "topicSlug": "isl-review-aussie-ig-comments-protect-college-sports-swimswam-breakdown",
+      "icon": "doc",
+      "title": "ISL All-Star recap, Aussie drama, and college sports policy",
+      "body": "The latest <strong>SwimSwam Breakdown</strong> covers the 2026 <strong>ISL</strong> All-Star Match, the <strong>Australian national team</strong> airing grievances via Instagram comments, and the ongoing conversation around the Protect College Sports Act. Three threads worth following.",
+      "url": "https://swimswam.com/isl-review-aussie-ig-comments-protect-college-sports-swimswam-breakdown/",
       "source": "SwimSwam"
     }
   ],
   "athlete": {
-    "name": "Bobby Finke",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Medaillenzeremonie_800_Meter_Freistil_Paris_24.jpg/330px-Medaillenzeremonie_800_Meter_Freistil_Paris_24.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "name": "Kaylee McKeown",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Medaillenzeremonie_100_m_Ruecken_Paris_24.jpg/330px-Medaillenzeremonie_100_m_Ruecken_Paris_24.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "photoCredit": "Photo: Gregor Rom, CC BY-SA 4.0, via Wikimedia Commons",
     "badges": [
-      "2x Olympic Gold",
-      "800 & 1500 Free Champion",
-      "NCAA Champion",
-      "American Record Holder"
+      "3x Olympic Gold",
+      "World Record Holder",
+      "World Champion",
+      "Backstroke Specialist"
     ],
-    "bio": "Bobby Finke is an American competitive swimmer born on November 6, 1999. He swam for the University of Florida under coach Anthony Nesty from 2018 to 2022 and previously trained with the Saint Petersburg Aquatics club under coach Fred Lewis. He currently continues training at the University of Florida as part of a professional group.\n\nFinke won two gold medals at the 2020 Summer Olympics in the men's 800-meter and 1500-meter freestyle events. At the 2024 Summer Olympics, he defended his 1500-meter freestyle title in a world record time of 14:30.67 and added a silver medal in the 800-meter freestyle. He was also a multiple NCAA champion and eleven-time All-American during his college career."
+    "bio": "Kaylee McKeown is an Australian swimmer born on 12 July 2001. She joined her older sister Taylor on the Australian Dolphins swim team at age 15, becoming one of its youngest members. She currently trains with the Griffith University swim group under coach Michael Bohl. She is widely considered the greatest backstroker of all time.\n\nMcKeown holds a record 10 individual backstroke titles across the Olympic Games and World Aquatics Championships. She won gold in both the 100 metre and 200 metre backstroke at the 2020 and 2024 Olympics. She holds world records in the long course and short course 200 metre backstroke. In 2023, World Aquatics named her Best Female Swimmer of the Year."
   },
   "events": []
 }
